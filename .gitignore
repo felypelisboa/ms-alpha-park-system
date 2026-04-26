@@ -1,0 +1,19 @@
+# sistema operacional
+.DS_Store
+Thumbs.db
+
+# editores
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# logs/temporários
+*.log
+*.tmp
+
+# segredos locais (cada subprojeto tem seus próprios .env / application-local.yml)
+.env
+.env.local
+*.local
